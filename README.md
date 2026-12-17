@@ -12,49 +12,39 @@ A privacy-first Windows desktop application for understanding screen time, focus
 
 </div>
 
-## Overview
+## Product at a glance
 
-Screen Monk helps users see where their time goes without relying on cloud-based activity tracking. It transforms desktop activity into clear, actionable insights, with a focus on privacy, simplicity and usability.
-
-This is the **public product showcase and engineering case study**. The application implementation is maintained separately in a private repository.
+| | |
+| --- | --- |
+| **Problem** | Understand desktop usage and focus habits without relying on cloud activity telemetry. |
+| **Delivery** | Published Windows application available through the Microsoft Store. |
+| **Stack** | Electron, React, TypeScript, Node.js, SQLite and native Windows integration. |
+| **Repository scope** | Public engineering case study; application implementation is maintained privately. |
 
 ## What it does
 
-- **Activity tracking:** Tracks time spent in foreground applications and presents daily and historical summaries.
-- **Analytics:** Organises application usage into categories, trends and productivity metrics.
-- **Focus tools:** Supports timed focus sessions and personal digital-wellbeing goals.
-- **Local-first storage:** Keeps activity records in a user-controlled local vault.
-- **Windows distribution:** Published on the Microsoft Store.
+- **Activity analytics:** Tracks foreground application usage and presents daily and historical summaries, usage categories, trends and productivity metrics.
+- **Focus workflows:** Supports timed focus sessions and digital-wellbeing goals.
+- **Local-first data:** Keeps activity records in a user-controlled local vault for the desktop application.
 
 ## Engineering overview
 
-| Layer | Technology and responsibility |
+| Layer | Technical responsibility |
 | --- | --- |
 | Desktop runtime | Electron and Node.js |
-| User interface | React, TypeScript and responsive desktop components |
+| User interface | React and TypeScript application dashboards and focus workflows |
 | Windows integration | Native foreground-window and activity detection |
-| Persistence | SQLite-backed activity history and user-configurable storage |
-| Application architecture | Separation of desktop lifecycle, renderer UI, inter-process communication and persistence |
+| Data layer | SQLite-backed activity history, local storage and usage aggregation |
+| Architecture | Separate desktop lifecycle, renderer UI, inter-process communication and persistence responsibilities |
 
-### Technical work
+## Evidence of delivery
 
-- Designed and implemented a Windows desktop application with a local-first data architecture.
-- Built activity collection, usage aggregation, analytics views and focus-session workflows.
-- Integrated native Windows capabilities with a TypeScript application and a React interface.
-- Packaged and shipped a user-installable Windows application through the Microsoft Store.
+The application can be explored through the [Microsoft Store listing](https://apps.microsoft.com/detail/9p0zb405dsfr?hl=en-GB&gl=IN) and the [product website](https://screenmonkwebsite.vercel.app). The screenshot above shows the actual activity dashboard and the type of analytics delivered to users.
 
-The application is evidence of end-to-end software delivery: product design, system architecture, implementation, desktop integration and distribution.
-
-## Try the application
-
-Visit the [Microsoft Store listing](https://apps.microsoft.com/detail/9p0zb405dsfr?hl=en-GB&gl=IN) to install Screen Monk, or explore the [product website](https://screenmonkwebsite.vercel.app).
+This case study demonstrates product design, desktop software engineering, local data processing and distribution. It does not contain source code or build artifacts, and no independent privacy or security certification is claimed.
 
 ## About the developer
 
-**Srinivas Jangiti** — Software engineering, applied AI/ML and full-stack development.
+**Srinivas Jangiti** · Software engineering, applied AI/ML and data analytics.
 
-[Portfolio](https://srinivasjangiti.in) · [LinkedIn](https://www.linkedin.com/in/srinivasajan/)
-
----
-
-This repository contains public-facing product documentation, not the Screen Monk application source or build artifacts.
+[Portfolio](https://srinivasjangiti.in) · [LinkedIn](https://www.linkedin.com/in/srinivasajan/) · [GitHub profile](https://github.com/srinivasjangiti)
